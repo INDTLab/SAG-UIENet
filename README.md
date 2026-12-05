@@ -1,4 +1,5 @@
-![](https://indtlab.github.io/projects/Packages/SAG-UIENet/Data/results/Visualization.png)
+<img width="1014" height="155" alt="image" src="https://github.com/user-attachments/assets/7f551928-2f4f-4945-bdb0-9ac7eb1afcd3" />
+
 
 <p align="center"> 
 <a href="https://indtlab.github.io/projects/SAG-UIENet.html" ><img src="https://img.shields.io/badge/HOME-Paper-important.svg"></a>
