@@ -1,4 +1,5 @@
-![](https://indtlab.github.io/projects/Packages/SAG-UIENet/Data/results/Visualization.png)
+<img width="1029" height="153" alt="image" src="https://github.com/user-attachments/assets/75701731-33ea-4aea-bde7-63354abff02f" />
+
 
 <p align="center"> 
 <a href="https://indtlab.github.io/projects/SAG-UIENet.html" ><img src="https://img.shields.io/badge/HOME-Paper-important.svg"></a>
@@ -41,7 +42,7 @@ pip install munch tensorboard torchmetrics kornia thop tensorflow
 We provide data sets used in the paper: [USIS10K](https://drive.google.com/file/d/1LdjLPaieWA4m8vLV6hEeMvt5wHnLg9gV/view?usp=sharing), [USIS16K](https://drive.google.com/file/d/14tbW3Ie8MfVjQy9DJKXnFlJ_g-6Z6xcX/view?usp=drive_link), [UIIS](https://drive.google.com/file/d/1MwGvsr2kJgKBGbU3zoZlXiqSSiP1ysGR/view?usp=sharing), [UIIS10K](https://drive.google.com/file/d/1MYQwWrQW_n9N-q_VPMuQaroIp5gS2f-u/view?usp=sharing)
 
 ### Models Weights
-All the model weights for SAG-UIENet are available here: [GoogleLink](https://drive.google.com/drive/folders/1nOYL0BdTaZ-2kXq7WsauR5EhfZrl-3h_)
+All the model weights for SAG-UIENet are available here: [GoogleLink](https://drive.google.com/drive/folders/1nOYL0BdTaZ-2kXq7WsauR5EhfZrl-3h_?usp=sharing)
 
 ### Train
 ```
@@ -68,10 +69,10 @@ python ./main.py \
 ### Citation
 ```
 @article{dai2026sag,
-  title={SAG-UIENet: A Salient-Attention-Guided Image Enhancement Network for Underwater Object Detection},
-  author={Dai, Qinghe and Wang, Chengjia and Dong, Junyu and Dong, Xinghui},
-  journal={IEEE Transactions on Circuits and Systems for Video Technology},
-  year={2026},
-  publisher={IEEE}
+    title={SAG-UIENet: A Salient-Attention-Guided Image Enhancement Network for Underwater Object Detection},
+    author={Dai, Qinghe and Wang, Chengjia and Dong, Junyu and Dong, Xinghui},
+    journal={IEEE Transactions on Circuits and Systems for Video Technology},
+    year={2026},
+    publisher={IEEE}
 }
 ```
