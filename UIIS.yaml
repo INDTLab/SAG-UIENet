@@ -1,0 +1,24 @@
+# Ultralytics YOLO 🚀, AGPL-3.0 license
+# UIIS dataset (Underwater Image Instance Segmentation)
+# Example usage: yolo train data=UIIS.yaml
+# parent
+# ├── ultralytics
+# └── datasets
+#     └── UIIS  ← downloads here
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: /data1/qinghe/数据集/UIIS/ # dataset root dir
+train: train/images # train images (relative to 'path') 3937 images
+val: val/images # val images (relative to 'path') 691 images
+test: val/images # test images (if available)
+
+# Classes
+names:
+  0: fish
+  1: reefs
+  2: plants
+  3: ruins
+  4: human
+  5: robot
+  6: seafloor
+

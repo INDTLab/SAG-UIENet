@@ -1,0 +1,25 @@
+# Ultralytics YOLO 🚀, AGPL-3.0 license
+# USIS10K dataset
+# Example usage: yolo train data=USIS10K.yaml
+# parent
+# ├── yolov11.my_ultralytics
+# └── datasets
+#     └── USIS10K  ← downloads here
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: /data1/qinghe/数据集/USIS10K/ # dataset root dir
+train: train/images # train images (relative to 'path') 7442 images
+val: val/images # val images (relative to 'path') 1594 images
+test: test/images # 1596 images
+
+# Classes
+names:
+  0: wrecks/ruins
+  1: fish
+  2: reefs
+  3: aquatic plants
+  4: human divers
+  5: robots
+  6: sea-floor
+
+
